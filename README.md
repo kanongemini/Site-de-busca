@@ -2,6 +2,13 @@
 
 Um site de busca de eletrodomésticos desenvolvido com React e tecnologias modernas, permitindo buscar, filtrar e comparar produtos das principais lojas do Brasil.
 
+# Fotos do Projeto
+<img width="1411" height="766" alt="Captura de Tela (905)" src="https://github.com/user-attachments/assets/e47ed83c-0d84-4fba-8b0b-00db333bcff1" />
+
+<img width="1417" height="775" alt="Captura de Tela (906)" src="https://github.com/user-attachments/assets/248345c8-2f6f-42ae-8afc-1190d1320898" />
+
+
+
 # 🛒 Visualização de Produtos
 
 Cartões de produtos com imagens de alta qualidade
